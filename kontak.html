@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontak Kami | Erik Jaya Abadi</title>
+    
+    <!-- PUSTAKA IKON: Font Awesome CDN (Agar logo otomatis muncul) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        body { background-color: #f4f4f9; color: #333; }
+        header { background-color: #1a1a2e; padding: 20px; display: flex; justify-content: space-between; align-items: center; }
+        header h1 { color: #e94560; }
+        nav a { color: #fff; text-decoration: none; margin-left: 20px; font-weight: bold; position: relative; padding-bottom: 5px; }
+        nav a::after { content: ''; position: absolute; width: 0; height: 2px; bottom: 0; left: 0; background-color: #e94560; transition: width 0.3s ease; }
+        nav a:hover::after { width: 100%; }
+
+        @keyframes slideUp {
+            from { opacity: 0; transform: translateY(50px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .container { max-width: 600px; margin: 50px auto; padding: 30px; background: white; border-radius: 8px; box-shadow: 0 4px 15px rgba(0,0,0,0.08); animation: slideUp 0.6s cubic-bezier(0.165, 0.84, 0.44, 1); }
+        h2 { text-align: center; margin-bottom: 25px; color: #1a1a2e; }
+        
+        /* --- BAGIAN LOGO SOSMED INTERAKTIF --- */
+        .social-contacts { display: flex; justify-content: space-around; margin-bottom: 30px; padding-bottom: 20px; border-bottom: 2px dashed #e2e8f0; }
+        .social-item { text-decoration: none; display: flex; flex-direction: column; align-items: center; font-weight: bold; font-size: 0.9rem; transition: all 0.3s ease; color: #555; }
+        
+        /* Efek hover logo melompat */
+        .social-item:hover { transform: translateY(-5px); }
+        .social-item .icon-circle { width: 55px; height: 55px; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 1.6rem; margin-bottom: 8px; transition: all 0.3s ease; }
+        
+        /* Background Warna Gradasi & Solid untuk Masing-masing Logo */
+        .whatsapp .icon-circle { background-color: #25D366; box-shadow: 0 4px 10px rgba(37, 211, 102, 0.3); }
+        .instagram .icon-circle { background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%); box-shadow: 0 4px 10px rgba(220, 39, 67, 0.3); }
+        .gmail .icon-circle { background-color: #EA4335; box-shadow: 0 4px 10px rgba(234, 67, 53, 0.3); }
+
+        /* Efek warna teks berubah saat logo disentuh */
+        .whatsapp:hover { color: #25D366; }
+        .instagram:hover { color: #dc2743; }
+        .gmail:hover { color: #EA4335; }
+        /* -------------------------------------- */
+
+        .form-group { margin-bottom: 15px; }
+        .form-group label { display: block; margin-bottom: 5px; font-weight: bold; }
+        
+        .form-group input, .form-group select, .form-group textarea { 
+            width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 4px; 
+            transition: all 0.3s ease; outline: none;
+        }
+        .form-group input:focus, .form-group select:focus, .form-group textarea:focus { 
+            border-color: #e94560; box-shadow: 0 0 8px rgba(233, 69, 96, 0.3); transform: scale(1.01);
+        }
+        
+        .form-group textarea { height: 100px; resize: vertical; }
+        
+        .btn-submit { 
+            width: 100%; background-color: #e94560; color: white; border: none; padding: 12px; 
+            font-size: 1rem; font-weight: bold; border-radius: 5px; cursor: pointer; transition: all 0.3s ease; 
+        }
+        .btn-submit:hover { background-color: #950740; transform: translateY(-2px); box-shadow: 0 5px 15px rgba(233, 69, 96, 0.3); }
+        .btn-submit:active { transform: translateY(0); }
+
+        footer { background-color: #1a1a2e; color: white; text-align: center; padding: 20px; margin-top: 60px; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Erik Jaya Abadi</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="katalog.html">Katalog</a>
+            <a href="tentang.html">Tentang Kami</a>
+            <a href="kontak.html">Kontak</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <h2>Hubungi / Negosiasi Motor</h2>
+        
+        <!-- BAGIAN LOGO REALISTIS -->
+        <div class="social-contacts">
+            <!-- Link WhatsApp -->
+            <a href="https://wa.me/6288802389615" target="_blank" class="social-item whatsapp">
+                <div class="icon-circle">
+                    <i class="fa-brands fa-whatsapp"></i> <!-- Logo WA Resmi -->
+                </div>
+                <span>WhatsApp</span>
+            </a>
+            
+            <!-- Link Instagram -->
+            <a href="https://instagram.com/erik_s.j" target="_blank" class="social-item instagram">
+                <div class="icon-circle">
+                    <i class="fa-brands fa-instagram"></i> <!-- Logo IG Resmi -->
+                </div>
+                <span>Instagram</span>
+            </a>
+            
+            <!-- Link Gmail -->
+            <a href="mailto:arakerik972@gmail.com?subject=Tanya%20Seputar%20Motor" class="social-item gmail">
+                <div class="icon-circle">
+                    <i class="fa-regular fa-envelope"></i> <!-- Logo Email Resmi -->
+                </div>
+                <span>Gmail</span>
+            </a>
+        </div>
+
+        <!-- FORMULIR PESAN -->
+        <form action="#" method="POST" onsubmit="alert('Pesan Anda berhasil dikirim! Tim kami akan segera menghubungi Anda.');">
+            <div class="form-group">
+                <label for="nama">Nama Lengkap</label>
+                <input type="text" id="nama" required placeholder="Masukkan nama Anda">
+            </div>
+            <div class="form-group">
+                <label for="email">Alamat Email</label>
+                <input type="email" id="email" required placeholder="Masukkan email Anda">
+            </div>
+            <div class="form-group">
+                <label for="motor">Motor yang Diminati</label>
+                <select id="motor">
+                    <option value="sport">Sport V-Twin 250cc</option>
+                    <option value="matic">Matic Premium 150cc</option>
+                    <option value="cruiser">Classic Cruiser 400cc</option>
+                    <option value="trail">Adventure Trail 150cc</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="pesan">Pesan atau Penawaran</label>
+                <textarea id="pesan" placeholder="Tuliskan penawaran harga atau pertanyaan Anda di sini..."></textarea>
+            </div>
+            <button type="submit" class="btn-submit">Kirim Pesan</button>
+        </form>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Erik Jaya Abadi. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tentang Kami | Erik Jaya Abadi</title>
+    <!-- Font Awesome untuk Ikon pendukung -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        body { background-color: #f4f4f9; color: #333; overflow-x: hidden; }
+        
+        /* Navigasi */
+        header { background-color: #1a1a2e; padding: 20px; display: flex; justify-content: space-between; align-items: center; }
+        header h1 { color: #e94560; }
+        nav a { color: #fff; text-decoration: none; margin-left: 20px; font-weight: bold; position: relative; padding-bottom: 5px; }
+        nav a::after { content: ''; position: absolute; width: 0; height: 2px; bottom: 0; left: 0; background-color: #e94560; transition: width 0.3s ease; }
+        nav a:hover::after { width: 100%; }
+
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Hero Tentang Kami */
+        .about-hero {
+            background: linear-gradient(rgba(26, 26, 46, 0.85), rgba(26, 26, 46, 0.85)), url('https://images.unsplash.com/photo-1568772585407-9361f9bf3a87?q=80&w=1000') no-repeat center center/cover;
+            height: 40vh; display: flex; flex-direction: column; justify-content: center; align-items: center; color: white; text-align: center; padding: 20px;
+        }
+        .about-hero h2 { font-size: 2.5rem; margin-bottom: 10px; animation: fadeInUp 0.6s ease-out; }
+        .about-hero p { font-size: 1.1rem; max-width: 600px; animation: fadeInUp 0.8s ease-out; color: #cbd5e1; }
+
+        /* Konten Utama */
+        .container { max-width: 1000px; margin: 50px auto; padding: 0 20px; animation: fadeInUp 1s ease-out; }
+        
+        .story-section { display: flex; gap: 40px; align-items: center; margin-bottom: 60px; flex-wrap: wrap; }
+        .story-text { flex: 1; min-width: 300px; }
+        .story-text h3 { font-size: 1.8rem; color: #1a1a2e; margin-bottom: 15px; }
+        .story-text p { line-height: 1.6; color: #555; margin-bottom: 15px; }
+        
+        .story-img { flex: 1; min-width: 300px; border-radius: 8px; overflow: hidden; box-shadow: 0 10px 20px rgba(0,0,0,0.1); }
+        .story-img img { width: 100%; height: auto; display: block; transition: transform 0.5s ease; }
+        .story-img:hover img { transform: scale(1.05); }
+
+        /* Angka Statistik (Counters) */
+        .stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; text-align: center; margin-bottom: 60px; }
+        .stat-card { background: white; padding: 30px; border-radius: 8px; box-shadow: 0 4px 10px rgba(0,0,0,0.05); transition: transform 0.3s; }
+        .stat-card:hover { transform: translateY(-5px); }
+        .stat-card i { font-size: 2.5rem; color: #e94560; margin-bottom: 15px; }
+        .stat-card h4 { font-size: 2rem; color: #1a1a2e; margin-bottom: 5px; }
+        .stat-card p { color: #777; font-weight: 500; }
+
+        /* Visi Misi */
+        .vision-mission { background-color: #1a1a2e; color: white; padding: 50px 30px; border-radius: 8px; text-align: center; }
+        .vision-mission h3 { font-size: 1.8rem; color: #e94560; margin-bottom: 20px; }
+        .vision-mission p { max-width: 800px; margin: 0 auto 30px; line-height: 1.6; color: #e2e8f0; }
+
+        footer { background-color: #1a1a2e; color: white; text-align: center; padding: 20px; margin-top: 60px; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Erik Jaya Abadi</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="katalog.html">Katalog</a>
+            <a href="tentang.html">Tentang Kami</a>
+            <a href="kontak.html">Kontak</a>
+        </nav>
+    </header>
+
+    <section class="about-hero">
+        <h2>Tentang Erik Jaya Abadi</h2>
+        <p>Membangun kepercayaan dan mempermudah jalan Anda menuju motor impian sejak tahun 2018.</p>
+    </section>
+
+    <div class="container">
+        <!-- Cerita Kami -->
+        <section class="story-section">
+            <div class="story-text">
+                <h3>Cerita Di Balik Erik Jaya Abadi</h3>
+                <p>Erik Jaya Abadi didirikan dengan satu misi sederhana: menghapus keraguan orang saat membeli motor bekas maupun baru. Kami memahami bahwa motor bukan sekadar alat transportasi, melainkan partner produktivitas harian Anda.</p>
+                <p>Setiap unit yang masuk ke dalam katalog kami telah melewati <strong>inspeksi ketat 50 titik</strong> oleh mekanik profesional untuk menjamin performa mesin, keaslian dokumen, dan kenyamanan berkendara Anda.</p>
+            </div>
+            <div class="story-img">
+                <img src="https://images.unsplash.com/photo-1558981403-c5f9899a28bc?q=80&w=600" alt="Bengkel Motor">
+            </div>
+        </section>
+
+        <!-- Statistik Keren -->
+        <section class="stats-grid">
+            <div class="stat-card">
+                <i class="fa-solid fa-motorcycle"></i>
+                <h4>1,200+</h4>
+                <p>Motor Terjual</p>
+            </div>
+            <div class="stat-card">
+                <i class="fa-solid fa-face-smile"></i>
+                <h4>99%</h4>
+                <p>Pelanggan Puas</p>
+            </div>
+            <div class="stat-card">
+                <i class="fa-solid fa-shield-halved"></i>
+                <h4>100%</h4>
+                <p>Garansi Dokumen Aman</p>
+            </div>
+        </section>
+
+        <!-- Visi & Misi -->
+        <section class="vision-mission">
+            <h3>Visi & Komitmen Kami</h3>
+            <p>"Menjadi platform jual-beli motor paling transparan, tepercaya, dan menjadi pilihan nomor satu bagi masyarakat Indonesia dengan memberikan layanan garansi yang nyata dan transaksi tanpa ribet."</p>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Erik Jaya Abadi. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
